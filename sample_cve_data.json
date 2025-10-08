@@ -1,0 +1,52 @@
+[
+  {
+    "cve_id": "CVE-2021-44228",
+    "severity": "CRITICAL",
+    "cvss_score": 10.0,
+    "description": "Apache Log4j2 remote code execution vulnerability. Allows attackers to execute arbitrary code.",
+    "affected_products": [
+      {
+        "vendor": "Apache",
+        "product": "Log4j",
+        "versions": [
+          "2.0-2.14.1"
+        ]
+      }
+    ],
+    "cwe": "CWE-502: Deserialization of Untrusted Data"
+  },
+  {
+    "cve_id": "CVE-2021-44223",
+    "severity": "CRITICAL",
+    "cvss_score": 9.8,
+    "description": "WordPress SQL injection vulnerability allowing database access.",
+    "affected_products": [
+      {
+        "vendor": "WordPress",
+        "product": "WordPress",
+        "versions": [
+          "5.8",
+          "5.8.1"
+        ]
+      }
+    ],
+    "cwe": "CWE-89: SQL Injection"
+  },
+  {
+    "cve_id": "CVE-2022-12345",
+    "severity": "HIGH",
+    "cvss_score": 7.5,
+    "description": "PHP remote file inclusion vulnerability.",
+    "affected_products": [
+      {
+        "vendor": "PHP",
+        "product": "PHP",
+        "versions": [
+          "7.4",
+          "8.0"
+        ]
+      }
+    ],
+    "cwe": "CWE-98: PHP File Inclusion"
+  }
+]
